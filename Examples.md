@@ -43,3 +43,13 @@ If the `Ethernet.linkStatus()` is invoked too soon, it may return `LinkOFF`. You
   }
 ```
 
+You can check with client.getWriteError() if EthernetClient could write the printed data:
+```
+  while (file.available()) {
+    client.write(file.read());
+    if (client.getWriteError()) {
+      Serial.println("Write error");
+      break;
+    }
+  }
+```
