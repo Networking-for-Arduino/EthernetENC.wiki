@@ -6,3 +6,5 @@ The library uses every call of a library's function to handle the network traffi
 To reduce the load, ENC28J60 can filter out packets with very simple rules and don't store them for processing. This way the library filters out broadcast packets and allows only packets with the given MAC address. Other filter is set to allow ARP broadcast. ARP is a protocol to get MAC address for IP address so the devices should answer at least to ARP broadcast requests for its IP address.
 
 DHCP protocol used to get an IP address and other network settings with `Ethernet.begin(mac);` can get the response with unicast (to MAC address) or as broadcast (sent to all). With filter on broadcast packets the library can't use the broadcast method. But the unicast method doesn't work on some network setups.
+
+UDP.beginMulticast is not supported, because the uIP stack doesn't support multicast.

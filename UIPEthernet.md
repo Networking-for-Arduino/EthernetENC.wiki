@@ -14,9 +14,8 @@ I transfered applicable fixes and enhancements from developed of EthernetENC to 
 Differences between EthernetENC and UIPEthernet/UIPEthernet:
 
 * EthernetENC uses SPI transactions to share the SPI bus with devices requiring different bus settings
-* EthernetENC sends a TCP packet only when the buffer is full. UIPEthernet sends the packet as soon as periodic check founds it.
-* EthernetENC uses flush() to send the last buffer as it is usual. UIPEthernet has flush() to discard unread data (it is a before Arduino 1.0 behavior).
-* EthernetENC doesn't receive broadcast messages and uses unicast mode to receive DHCP responses
+* EthernetENC uses flush() to send the buffer immediately. UIPEthernet has flush() to discard unread data (it is a before Arduino 1.0 behavior).
+* EthernetENC doesn't receive UDP broadcast messages and uses unicast mode to receive DHCP responses
 * EthernetENC has some uipethernet-conf.h settings changed
 * EthernetENC doesn't support Mbed
 * EthernetENC doesn't have code to guess the CS pin for different boards (Ethernet.init is used to set the pin from sketch)
