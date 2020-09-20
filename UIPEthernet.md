@@ -19,5 +19,6 @@ Differences between EthernetENC and UIPEthernet/UIPEthernet:
 * EthernetENC has some uipethernet-conf.h settings changed
 * EthernetENC doesn't support Mbed
 * EthernetENC doesn't have code to guess the CS pin for different boards (Ethernet.init is used to set the pin from sketch)
+* EthernetENC is build with arduino's `dot_a_linkage` flag for efficient linking. UIPEthernet can't use it, because of the old library format with source codes in projects root and not in src folder
 
 
