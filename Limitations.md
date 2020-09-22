@@ -8,3 +8,5 @@ To reduce the load, ENC28J60 can filter out packets with very simple rules and d
 DHCP protocol used to get an IP address and other network settings with `Ethernet.begin(mac);` can get the response with unicast (to MAC address) or as broadcast (sent to all). With filter on broadcast packets the library can't use the broadcast method. But the unicast method doesn't work on some network setups.
 
 UDP.beginMulticast is not supported, because the uIP stack doesn't support multicast.
+
+EthernetServer in EthernetENC library doesn't support writing to all clients because it takes flash and RAM (16 bytes) and has little use. This function is in extended EthernetServerPrint class.
