@@ -1,4 +1,4 @@
-The EthernetENC library has some settings to balance performance and memory usage. This settings are in `utility/uipethernet-conf.h` file or can be specified as -D parameters for compilation.
+The EthernetENC library has some settings to balance performance and memory usage. These settings are in `utility/uipethernet-conf.h` file or can be specified as -D parameters for compilation.
 
 `UIP_CONF_MAX_CONNECTIONS` is a maximum number of connected EthernetClient connections. The default value is 4.
 

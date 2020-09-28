@@ -1,5 +1,5 @@
 
-ENC28J60 only receives and sends raw network packets. All the logic to process this packets must be in the MCU. Some of this packets are for the sketch, but TCP/IP requires many small service packets for address resolving and delivery confirmation to be send and received. This is handled by the library.
+ENC28J60 only receives and sends raw network packets. All the logic to process these packets must be in the MCU. Some of these packets are for the sketch, but TCP/IP requires many small service packets for address resolving and delivery confirmation to be send and received. This is handled by the library.
 
 The library uses every call of a library's function to handle the network traffic. If the sketch doesn't call any function of the library for some time, the network communication fails. The solution is in [Examples](Examples.md).
 
