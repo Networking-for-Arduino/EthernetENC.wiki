@@ -5,8 +5,6 @@ In ChatServer and DhcpChatServer examples please use `EthernetServerWrite server
 
 If you use Linux telnet client to communicate with the ChatServer examples, change the port to 2323. The Linux telnet client attempts to negotiate the connection settings with the server. This is not a problem of the EthernetENC library. 
 
-The LinkStatus example will not work without Ethernet.begin(mac, ip).
-
 In UDPSendReceiveString example add `#define UDP_TX_PACKET_MAX_SIZE 256`.
 
 To have a nicer WebClient example you can replace server to "arduino.cc" and GET and Host string print with
