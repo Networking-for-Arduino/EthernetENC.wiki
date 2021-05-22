@@ -3,7 +3,7 @@ EthernetENC is the Ethernet library for Microchip's ENC28J60 network controller.
 EthernetENC is a modern version of the UIPEthernet library. The modernization includes:
 * support of many Arduino architectures by using the architecture specific Arduino SPI library
 * SPI transactions to share the SPI bus with devices with different communication settings
-* requested SPI speed is 20 MHz - maximum for the ENC. The SPI library evaluates the speed according to MCU capabilities. For example for a 16 MHz AVR it is 8 MHz, but for ARM MCUs it is the requested 20 MHz. 
+* requested SPI speed is 20 MHz - maximum for the ENC. The SPI library evaluates the speed according to MCU capabilities. For example for a 16 MHz AVR it is 8 MHz, for a SAMD21 it is 12 MHz. 
 *  in blocking functions calls yield() for scheduling libraries or RTOS 
 * functions added for Ethernet 2.0 API
   * Ethernet.init() to set the CS pin
