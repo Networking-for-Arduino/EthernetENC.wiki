@@ -11,6 +11,7 @@ EthernetENC is a modern version of the UIPEthernet library. The modernization in
   * EthernetServer.accept()
 * implements availableForWrite() for EthernetClient  
 * implements EthernetClient.flush() to send the packet immediately
+* has UDP backlog to receive more than one message at time
 * compatible include file names Ethernet.h, EthernetClient.h, EthernatServer.h and EthernetUdp.h. Including EthernetENC.h in main ino file ensures EtnernetENC library is used. Libraries including Ethernet.h will use EthernetENC instead of Ethernet library. 
 * Arduino 1.5 library format built with dot_a_linkage option for optimal build result
 
