@@ -12,3 +12,5 @@ Modification of the common version:
 Modification of the Robotdyn version:
 
 ![Robotdyn Nano shield patch](robotdyn-shield-patch.jpg)
+
+[Robotdyn shield pinout (pdf)](NanoEthENC28J60-Shield.pdf)
