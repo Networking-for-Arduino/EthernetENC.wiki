@@ -7,7 +7,7 @@ If you use Linux telnet client to communicate with the ChatServer examples, chan
 
 In UDPSendReceiveString example add `#define UDP_TX_PACKET_MAX_SIZE 256`.
 
-To have a nicer WebClient example you can replace server to "arduino.cc" and GET and Host string print with
+To have a nicer WebClient example you can replace server to "arduino.tips" and GET and Host string print with
 ```
     client.println("GET /asciilogo.txt HTTP/1.1");
     client.print("Host: ");
